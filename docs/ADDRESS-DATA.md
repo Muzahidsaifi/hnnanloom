@@ -1,0 +1,1 @@
+Local lookup data derived from the raw postal workbook in thai-address-database 0.0.33 (Sellsuki, ISC, https://github.com/Sellsuki/thai-address-database). The searchable suggestions include Thai names and postcodes. They are not a live postal authority feed. Confirm deliveries and rates with the carrier.

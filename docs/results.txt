@@ -1,0 +1,41 @@
+✔ server price and coupon (2.498021ms)
+✔ reject invalid quantities (0.469955ms)
+✔ province shipping (0.211909ms)
+✔ signed Stripe fixture, duplicate and mismatch (6.870339ms)
+✔ paid Stripe orders require manual approval and ignore late failure (0.288293ms)
+✔ failed checkout releases units once even on duplicate events (0.564543ms)
+✔ OTP rejects wrong session, expired code and reuse (52.097622ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 702.034687
+Blank merchant store verified
+CSV import, media references, publish, revisions and authorization verified
+Last-unit race, gift ledger, return, over-refund guard, partial and remaining refund verified
+Refund PDF, reports, staff controls, schema markup and MFA verified
+SMTP register OTP success
+profile + address OK
+pending COD OK
+ownership + reject restores exactly once OK
+admin confirm → COD collection → review → return → refund record OK
+Thai account and footer overflow checks OK
+SMTP reset and password login OK
+SMTP OTP sign in OK
+bank slip approval OK
+1366 OK
+320 OK
+360 OK
+390 OK
+412 OK
+768 OK
+1024 OK
+1920 OK
+Thai PDF, access control, stock OK
+cancel refund stock OK
+media upload product update OK
+Thai OK
+PASS
